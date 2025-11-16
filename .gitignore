@@ -1,0 +1,55 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+bin/
+obj/
+out/
+TestResults/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+
+# IDEs
+.vs/
+.idea/
+.vscode/
+*.code-workspace
+
+# Logs
+logs/
+*.log
+
+# Packages
+*.nupkg
+packages/
+
+# EF
+MigrationsScript.sql
+
+# Dotnet tools
+.dotnet-tools/
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# Temp
+*.tmp
+*.temp
+~$*
+
+# Publish
+publish/
+
+# Secrets (configure via User Secrets or env vars)
+.env
+secrets.json
+appsettings.*.local.json
+
+# Docker
+**/.docker/**
+*.pid
